@@ -1,6 +1,6 @@
 {
   "name": "@ghostery/trackerdb",
-  "version": "1.0.976",
+  "version": "1.0.977",
   "description": "Ghostery Tracker Database",
   "type": "module",
   "scripts": {
