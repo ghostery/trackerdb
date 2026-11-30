@@ -58,53 +58,15 @@ jobs:
         run: npm publish --access public --provenance
 
       - name: Create Release
-        id: create_release
-        uses: actions/create-release@v1
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} # This token is provided by Actions, you do not need to create your own token
-        with:
-          tag_name: ${{ env.TAG_NAME }}
-          release_name: ${{ env.TAG_NAME }}
-          body: Ghostery Tracker DB release for ${{ env.TAG_NAME }}
-          draft: false
-          prerelease: false
-
-      - name: Upload SQL
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }}
-          asset_path: ./dist/trackerdb.db
-          asset_name: trackerdb.db
-          asset_content_type: application/vnd.sqlite3
-
-      - name: Upload JSON
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }}
-          asset_path: ./dist/trackerdb.json
-          asset_name: trackerdb.json
-          asset_content_type: application/json
-
-      - name: Upload Engine
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }}
-          asset_path: ./dist/trackerdb.engine
-          asset_name: trackerdb.engine
-          asset_content_type: application/octet-stream
-
-      - name: Upload TXT
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }}
-          asset_path: ./dist/trackerdb.txt
-          asset_name: trackerdb.txt
-          asset_content_type: text/plain
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # --target: tag the commit that triggered this run, not the version bump commit pushed above
+          gh release create "$TAG_NAME" \
+            --target "$GITHUB_SHA" \
+            --title "$TAG_NAME" \
+            --notes "Ghostery Tracker DB release for $TAG_NAME" \
+            dist/trackerdb.db \
+            dist/trackerdb.json \
+            dist/trackerdb.engine \
+            dist/trackerdb.txt
