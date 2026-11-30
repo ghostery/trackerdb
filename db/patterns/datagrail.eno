@@ -1,0 +1,13 @@
+name: DataGrail CMP
+category: consent
+website_url: https://www.datagrail.io/platform/consent-management/
+organization: datagrail
+
+--- domains
+datagrail.io
+--- domains
+
+--- filters
+||api.consentjs.datagrail.io/*/consent-loader.js^$3p
+||api.consentjs.datagrail.io/consent/*/consent.js^$3p
+--- filters
