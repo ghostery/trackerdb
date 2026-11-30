@@ -1,0 +1,13 @@
+name: Ezoic BidSystem
+category: advertising
+website_url: https://bidsystem.ai/
+organization: ezoic
+
+--- domains
+bidsystem.ai
+--- domains
+
+--- filters
+||ads.bidsystem.ai/bsads.js^$3p
+||go.ezodn.com/porpoiseant/ezbidsystem.js^$3p
+--- filters

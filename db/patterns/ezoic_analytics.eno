@@ -1,0 +1,13 @@
+name: Ezoic Analytics
+category: advertising
+tags: site-statistics
+website_url: https://www.ezoic.com/big-data-analytics
+organization: ezoic
+
+--- domains
+ezoicanalytics.com
+--- domains
+
+--- filters
+||ezoicanalytics.com/analytics.js^$3p
+--- filters

@@ -1,0 +1,18 @@
+name: Ezoic
+category: advertising
+tags: cross-site
+website_url: https://www.ezoic.com/
+organization: ezoic
+
+--- domains
+ezoic.com
+ezoic.net
+ezodn.com
+ezojs.com
+--- domains
+
+--- filters
+||ezoic.com^$3p
+||ezoic.net^$3p
+||ezojs.com^$3p
+--- filters

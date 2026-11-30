@@ -1,0 +1,13 @@
+name: Ezoic CMP (GateKeeper)
+category: consent
+website_url: https://gatekeeperconsent.com/
+organization: ezoic
+
+--- domains
+gatekeeperconsent.com
+--- domains
+
+--- filters
+||cmp.gatekeeperconsent.com/min.js^$3p
+||the.gatekeeperconsent.com/cmp.min.js^$3p
+--- filters
