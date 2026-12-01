@@ -1,0 +1,16 @@
+name: Pandectes
+category: consent
+website_url: https://pandectes.io/
+organization: pandectes
+
+--- domains
+pandect.es
+--- domains
+
+--- filters
+||app.pandect.es^$3p
+||consents.pandect.es^$3p
+||geo.pandect.es^$3p
+||st.pandect.es^$3p
+||cdn.shopify.com/extensions/*/gdpr-cookie-consent-*/assets/pandectes-
+--- filters

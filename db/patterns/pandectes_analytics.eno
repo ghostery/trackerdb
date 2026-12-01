@@ -1,0 +1,13 @@
+name: Pandectes Analytics
+category: site_analytics
+tags: passive-statistics
+website_url: https://help.pandectes.io/en/article/understanding-banner-impressions-in-analytics-1b8bfjz/
+organization: pandectes
+
+--- domains
+a.pandect.es
+--- domains
+
+--- filters
+||a.pandect.es^$3p
+--- filters
