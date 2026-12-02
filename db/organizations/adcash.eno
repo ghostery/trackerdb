@@ -1,9 +1,9 @@
 name: Adcash
 website_url: https://www.adcash.com/
 privacy_policy_url: https://www.adcash.com/legal-info/
-privacy_contact: 
-country: US
-description: "A leading international performance-based advertising network, Adcash delivers high quality results for some of the world’s foremost advertisers across a premium network of 30000 publishers in over 70 countries."
+privacy_contact: legal@adcash.com
+country: EE
+description: Adcash OÜ is an Estonian ad tech company based in Tallinn, founded in 2008 by French entrepreneurs. It runs an advertising platform that places advertisers' ads on publishers' websites in formats such as pop-under, interstitial, in-page push, display and video ads. Publishers can also host its ad script on their own servers as an anti-adblock solution, so that ads still reach visitors who use ad blockers.
 
 --- notes
 --- notes

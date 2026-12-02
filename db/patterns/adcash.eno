@@ -5,8 +5,10 @@ organization: adcash
 
 --- domains
 adcash.com
+acscdn.com
 --- domains
 
 --- filters
 ||adcash.com^$3p
+||acscdn.com^$3p
 --- filters
