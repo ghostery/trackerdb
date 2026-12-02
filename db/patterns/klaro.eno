@@ -1,0 +1,14 @@
+name: Klaro
+category: consent
+website_url: https://klaro.org/
+organization: kiprotect
+
+--- domains
+kiprotect.com
+--- domains
+
+--- filters
+||api.kiprotect.com^$3p
+||cdn.kiprotect.com^$3p
+||cdn.jsdelivr.net/npm/klaro^
+--- filters
