@@ -1,0 +1,11 @@
+name: Biskoui Analytics
+category: site_analytics
+tags: passive-statistics
+website_url: https://developers.biskoui.ch/docs/configure/dashboard-overview#5-analytics--reporting
+organization: chewy_labs
+alias: biskoui
+
+--- filters
+||api.biskoui.ch/v1/cookie-banners/*/view^$3p
+||api.biskoui.ch/v1/cookie-banners/*/engagement^$3p
+--- filters

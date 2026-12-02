@@ -1,0 +1,14 @@
+name: Biskoui
+category: consent
+website_url: https://biskoui.ch/en/
+organization: chewy_labs
+
+--- domains
+biskoui.ch
+biskoui.com
+--- domains
+
+--- filters
+||static.biskoui.ch^$3p
+||cdn.biskoui.com^$3p
+--- filters
