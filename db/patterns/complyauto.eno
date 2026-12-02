@@ -1,0 +1,13 @@
+name: ComplyAuto
+category: consent
+website_url: https://complyauto.com/privacy/
+organization: complyauto
+
+--- domains
+complyauto.com
+--- domains
+
+--- filters
+||cdn.complyauto.com^$3p
+||privacy-public.complyauto.com^$3p
+--- filters
