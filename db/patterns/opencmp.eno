@@ -1,0 +1,13 @@
+name: OpenCMP
+category: consent
+website_url: https://traffective.com/en/data-protection/
+organization: showheroes
+
+--- domains
+opencmp.net
+--- domains
+
+--- filters
+||cdn.opencmp.net^$3p
+||cdntrf.com/api/country/$3p
+--- filters
