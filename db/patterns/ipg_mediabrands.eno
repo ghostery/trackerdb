@@ -1,7 +1,7 @@
 name: IPG Mediabrands
 category: advertising
-website_url: 
-organization: ipg_mediabrands
+website_url: https://omnicommedia.com/
+organization: omnicom
 
 --- domains
 mbww.com
@@ -10,3 +10,7 @@ mbww.com
 --- filters
 ||tt.mbww.com^$3p
 --- filters
+
+--- notes
+As of December 2026, tt.mbww.com no longer resolves, but some sites still embed it.
+--- notes
