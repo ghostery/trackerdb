@@ -1,0 +1,14 @@
+name: Logiwolf
+category: site_analytics
+tags: passive-statistics, site-statistics
+website_url: https://logiwolf.com/
+organization: foldercrate
+
+--- domains
+logiwolf.com
+--- domains
+
+--- filters
+||app.logiwolf.com/pixel/$3p
+||app.logiwolf.com/pixel-track/$3p
+--- filters
