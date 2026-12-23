@@ -1,6 +1,7 @@
 name: jsDelivr
 category: hosting
 website_url: https://www.jsdelivr.com/
+organization: volentio_jsd_limited
 
 --- domains
 jsdelivr.net
